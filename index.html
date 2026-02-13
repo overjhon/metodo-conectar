@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Conectar - Rodolfo Henrique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style id="afzeeditor-styles-desktop">
+        #mentor>.container>.mentor-content>.mentor-image>img {
+            border-top-left-radius: 90px !important;
+            border-bottom-right-radius: 90px !important;
+        }
+    </style>
+    <style data-afze-code-editor-only="1">
+        *:not(.container):not(.row) {
+            max-width: 100% !important
+        }
+
+        img {
+            height: auto !important;
+        }
+
+        .w-0 {
+            width: 0% !important;
+        }
+
+        .w-15 {
+            width: 15% !important;
+        }
+
+        .w-30 {
+            width: 30% !important;
+        }
+
+        .w-35 {
+            width: 35% !important;
+        }
+
+        .w-40 {
+            width: 40% !important;
+        }
+
+        .w-45 {
+            width: 45% !important;
+        }
+
+        .w-60 {
+            width: 60% !important;
+        }
+
+        .w-65 {
+            width: 65% !important;
+        }
+
+        .w-85 {
+            width: 85% !important;
+        }
+
+        .w-95 {
+            width: 95% !important;
+        }
+
+        @media (max-width:768px) {
+
+            .w-15,
+            .w-20,
+            .w-25,
+            .w-30,
+            .w-35,
+            .w-40,
+            .w-45,
+            .w-50,
+            .w-60,
+            .w-65,
+            .w-75,
+            .w-85,
+            .w-95 {
+                width: 100% !important
+            }
+
+            .w-md-90 {
+                width: 90% !important;
+            }
+        }
+
+        .w-fit-content {
+            width: fit-content
+        }
+
+        .fs-7 {
+            font-size: .75rem
+        }
+
+        .fs-2 {
+            font-size: .75rem
+        }
+
+        .fs-8 {
+            font-size: .5rem
+        }
+
+        .fs-9 {
+            font-size: .25rem
+        }
+
+        .fs-large-1 {
+            font-size: calc(1.425rem + 3.0vw) !important;
+        }
+
+        .fs-large-2 {
+            font-size: calc(1.475rem + 3.7vw) !important;
+        }
+
+        @media (min-width:1200px) {
+            .fs-large-1 {
+                font-size: 3.5rem !important
+            }
+
+            .fs-large-2 {
+                font-size: 4.5rem !important
+            }
+
+            .top-lg-20 {
+                top: 20% !important
+            }
+
+            .position-lg-sticky {
+                position: sticky !important
+            }
+        }
+
+        .fw-800 {
+            font-weight: 800
+        }
+
+        @media (max-width:768px) {
+            .text-mobile-center {
+                text-align: center !important
+            }
+        }
+
+        .float-left {
+            float: left !important
+        }
+
+        .py-6 {
+            padding-top: 4rem !important;
+            padding-bottom: 4rem !important
+        }
+
+        .ml-auto {
+            margin-left: auto !important;
+        }
+
+        .mr-auto {
+            margin-right: auto !important;
+        }
+
+        .rounded-circle {
+            border-radius: 50% !important
+        }
+
+        .rounded-2 {
+            border-radius: 1.4rem !important;
+        }
+
+        .bg-gray-2 {
+            background-color: #dadada !important;
+        }
+
+        .gradiend-radial-white {
+            background-image: url(../../lib/images/gradient-radial-white.png) !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+        }
+
+        .gradiend-radial-white-bottom-white {
+            background-image: url(../../lib/images/gradient-radial-white-bottom-white.png) !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+        }
+
+        .border-black {
+            border-color: #000 !important;
+        }
+
+        body {
+            font-family: Raleway, sans-serif;
+            background-color: #f5f5f5;
+            color: #000
+        }
+
+        @media (min-width:1400px) {
+
+            .container,
+            .container-lg,
+            .container-md,
+            .container-sm,
+            .container-xl,
+            .container-xxl {
+                max-width: 1100px
+            }
+        }
+
+        .text-primary {
+            color: #ffc138 !important
+        }
+
+        .border-primary {
+            border-color: #ffc0387f !important
+        }
+
+        .bg-primary {
+            background-color: #ffc138 !important;
+        }
+
+        mark {
+            background-color: #f4cf08;
+            padding: .05em .1em;
+            border-radius: .23em
+        }
+
+        .text-success {
+            color: #00d802 !important
+        }
+
+        .bg-success {
+            background-color: #1BA71D !important
+        }
+
+        .bg-dark {
+            background-color: #0e0e0e !important;
+        }
+    </style>
+    <style id="afzeeditor-styles-tablet">
+        @media screen and (max-width: 991px) {
+            #mentor>.container>.mentor-content>.mentor-image>img {
+                border-top-left-radius: 90px !important;
+                border-bottom-right-radius: 90px !important;
+            }
+        }
+    </style>
+    <style id="afzeeditor-styles-mobile"></style>
+    <link rel="icon"
+        href="https://cdn2.afze-host.com/user-gallery/6a8046ab-8fad-11ee-8a0e-fa163ed96ae2/1747239352-favicon.png">
+</head>
+
+<body class="">
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>MÉTODO <span>CONECTAR</span></h1>
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#mentor">Mentor</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#para-quem">Para Quem</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#investimento">Investimento</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Desbloqueie seu <span class="highlight">Potencial Máximo</span> com o <span class="highlight stroke"
+                        data-text="Método Conectar">Método Conectar</span></h1>
+                <p>Domine técnicas exclusivas de alta performance e alcance resultados extraordinários em sua vida
+                    pessoal e profissional. Uma abordagem científica para transformar sua mente e sua realidade.</p>
+                <div class="cta-buttons">
+                    <a href="#investimento" class="btn primary">Quero Transformar Minha Vida</a>
+                    <a href="#como-funciona" class="btn secondary">Conhecer a Metodologia</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mentor" id="mentor">
+        <div class="container">
+            <h2 class="mentor-title">QUEM É SEU <span class="highlight">MENTOR</span></h2>
+
+            <div class="mentor-content">
+                <div class="mentor-image">
+                    <img src="https://cdn.afze-host3.com/user-gallery/6a8046ab-8fad-11ee-8a0e-fa163ed96ae2/1758724595-afzst-r2cf-GeminiGeneratedImagecy1voscy1voscy1v.png"
+                        alt="Rodolfo Henrique">
+                    <div class="mentor-image-overlay"></div>
+                </div>
+
+                <div class="mentor-bio">
+                    <h3>Rodolfo Henrique</h3>
+                    <p class="mentor-tag">Especialista em Tráfego Pago, Comunicação Estratégica e Vendas.</p>
+                    <p>Mas, acima disso, alguém que transforma caos em crescimento estruturado.</p>
+
+                    <div class="mentor-highlight">
+                        <p>Após anos atuando na linha de frente de negócios digitais e locais, desenvolvi uma
+                            metodologia própria que conecta posicionamento, conversão e consistência, sem achismos, sem
+                            fórmulas enlatadas.</p>
+                    </div>
+
+                    <p>Já ajudei dezenas de marcas a saírem do zero e escalarem faturamento com uma estrutura de vendas
+                        pensada para o que realmente importa: atrair os clientes certos e vender todos os dias.</p>
+
+                    <div class="mentor-highlight">
+                        <p>Aqui, você não vai aprender só a fazer anúncios. Você vai aprender a pensar como estrategista
+                            e agir como quem sabe o que está fazendo.</p>
+                    </div>
+
+                    <p>Se você está cansado de testar o que não funciona, o Método CONECTAR é onde sua virada começa.
+                    </p>
+
+                    <div class="achievements">
+                        <div class="achievement">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <h3 data-count="45">45</h3>
+                            <p>Clientes atendidos</p>
+                        </div>
+                        <div class="achievement">
+                            <i class="fa-solid fa-star"></i>
+                            <h3 data-count="97">97</h3>
+                            <p>% de satisfação</p>
+                        </div>
+                        <div class="achievement">
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                            <h3 data-count="12">12</h3>
+                            <p>Anos de experiência</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits" id="beneficios">
+        <div class="container">
+            <h2 class="section-title">O QUE VOCÊ <span class="highlight">CONSEGUE</span></h2>
+
+            <div class="benefits-container">
+                <div class="benefit-card">
+                    <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>Clareza de Posicionamento</h3>
+                    <p>Descubra exatamente a quem vender, como se comunicar e qual proposta realmente faz sentido para
+                        seu negócio.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="icon"><i class="fa-solid fa-comments-dollar"></i></div>
+                    <h3>Mensagem que Converte</h3>
+                    <p>Aprenda a estrutura de mensagem que fala diretamente com as dores, desejos e objeções do seu
+                        cliente ideal.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Estratégia de Crescimento</h3>
+                    <p>Implemente um sistema para captar leads, converter vendas e escalar resultados de forma
+                        consistente.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                    <h3>Plano de Ação sob Medida</h3>
+                    <p>Receba um diagnóstico claro do seu negócio, com análise estratégica e materiais prontos para
+                        aplicar ações de forma rápida, segura e com foco em resultado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="for-whom" id="para-quem">
+        <div class="container">
+            <h2 class="section-title">Para <span class="highlight">Quem</span> é Este Método?</h2>
+
+            <div class="roadmap-container">
+                <div class="roadmap-progress">
+                    <div class="progress-track"></div>
+                    <div class="progress-fill"></div>
+                </div>
+
+                <div class="roadmap-items">
+                    <div class="roadmap-item" data-step="1">
+                        <div class="roadmap-dot">
+                            <div class="dot-icon">
+                                <i class="fa-solid fa-arrow-trend-up"></i>
+                            </div>
+                        </div>
+                        <div class="roadmap-content">
+                            <h3>Pessoas em Transição de Carreira</h3>
+                            <p>Destaque-se no mercado de trabalho e encontre novas oportunidades que combinem com suas
+                                habilidades e paixões, mesmo em um cenário competitivo.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-item" data-step="2">
+                        <div class="roadmap-dot">
+                            <div class="dot-icon">
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="roadmap-content">
+                            <h3>Afiliados</h3>
+                            <p>Expanda seu alcance e conquiste novos clientes com técnicas avançadas de marketing e
+                                comunicação que geram conversões de alta qualidade.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-item" data-step="3">
+                        <div class="roadmap-dot">
+                            <div class="dot-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                        </div>
+                        <div class="roadmap-content">
+                            <h3>Produtores Digitais</h3>
+                            <p>Comunique seu conhecimento com autoridade e eficiência, criando conteúdos mais
+                                engajadores e produtos que realmente resolvem as dores do seu público.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-item" data-step="4">
+                        <div class="roadmap-dot">
+                            <div class="dot-icon">
+                                <i class="fa-solid fa-shop"></i>
+                            </div>
+                        </div>
+                        <div class="roadmap-content">
+                            <h3>Donos de Negócios Físicos</h3>
+                            <p>Adapte seu negócio tradicional ao mundo digital e descubra novas estratégias para atrair
+                                clientes e aumentar sua visibilidade no mercado local.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-item" data-step="5">
+                        <div class="roadmap-dot">
+                            <div class="dot-icon">
+                                <i class="fa-solid fa-user-gear"></i>
+                            </div>
+                        </div>
+                        <div class="roadmap-content">
+                            <h3>Empreendedores Digitais</h3>
+                            <p>Construa uma base sólida desde o início para seu negócio online, com estratégias
+                                validadas que aceleram seu crescimento e multiplicam seus resultados.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-item" data-step="6">
+                        <div class="roadmap-dot">
+                            <div class="dot-icon">
+                                <i class="fa-solid fa-hashtag"></i>
+                            </div>
+                        </div>
+                        <div class="roadmap-content">
+                            <h3>Social Medias e Freelancers</h3>
+                            <p>Destaque-se no mercado e atraia clientes de maior valor, posicionando-se como autoridade
+                                em sua área e cobrando o que realmente merece.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <h2 class="section-title">Como <span class="highlight">funciona?</span></h2>
+
+            <div class="journey">
+                <div class="journey-step">
+                    <div class="journey-image">
+                        <img src="./assets/img/pesquisas.png" alt="Pesquisas do jeito certo" class="feature-image">
+                    </div>
+                    <div class="journey-content">
+                        <h3>Pesquisas do jeito certo</h3>
+                        <p>Mais de 80% das respostas que você coleta em pesquisas tradicionais são distorcidas,
+                            imprecisas ou socialmente moldadas. O problema? Você toma decisões baseado nisso, e sabota
+                            seus resultados sem perceber.</p>
+                        <p>A realidade é dura: seu público mente. Não por mal, mas porque nem ele sabe, com clareza, o
+                            que realmente quer.</p>
+                    </div>
+                </div>
+
+                <div class="journey-connector"></div>
+
+                <div class="journey-step">
+                    <div class="journey-content">
+                        <h3>Biohacking Persona</h3>
+                        <p>No Método Conectar, você aprende a acessar o que o seu público tenta esconder, até de si
+                            mesmo.</p>
+                        <p>Com a técnica exclusiva de Biohacking Persona, você ultrapassa a superfície e identifica os
+                            gatilhos emocionais que movem decisões. É neurociência aplicada à estratégia. É conversão
+                            baseada em comportamento real, e não em achismo.</p>
+                    </div>
+                    <div class="journey-image">
+                        <img src="./assets/img/bio-hack.png" alt="Biohacking Persona" class="feature-image">
+                    </div>
+                </div>
+
+                <div class="journey-connector"></div>
+
+                <div class="journey-step">
+                    <div class="journey-image">
+                        <img src="./assets/img/mapa.png" alt="Mapas Decisórios" class="feature-image">
+                    </div>
+
+                    <div class="journey-content">
+                        <h3>Mapas Decisórios</h3>
+                        <p>Quem não tem um mapa, se perde. Quem segue barulho, falha.</p>
+                        <p>Aqui, você acessa Mapas Decisórios, estruturas organizadas que reduzem a dúvida, eliminam
+                            distrações e orientam suas escolhas com clareza. Você sabe o que priorizar, o que cortar e o
+                            que validar, com método e foco no retorno.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="depoimentos">
+        <div class="container">
+            <h2 class="section-title">O Que Dizem Nossos Alunos</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Graças a Rodolfo, minha marca pessoal deu um salto extraordinário, juntamente com o
+                            acompanhamento pessoal por mais de 3 anos. Reposicionou totalmente meu branding e
+                            transformou totalmente minha presença no mercado digital. Deixou de ser um mentor e se
+                            tornou um amigo."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="./assets/img/dantas.png" alt="Depoimento">
+                        <div>
+                            <h4>Alain Dantas</h4>
+                            <p>Gestor de carreiras / Empresário</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"A Casa Habita deu um salto com o suporte do Rodolfo. As campanhas de tráfego pago foram
+                            direcionadas com precisão, atraindo leads realmente interessados nos nossos empreendimentos.
+                            O resultado foi claro: aumento no volume de visitas e mais unidades vendidas. Vimos as
+                            vendas ganharem ritmo e previsibilidade."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="./assets/img/casa-habita.png" alt="Depoimento">
+                        <div>
+                            <h4>Casa Habita</h4>
+                            <p>Incorporadora / Mercado Imobiliário</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"A parceria com o Rodolfo foi um divisor de águas pra gente. Criando uma identidade visual
+                            forte e profissional, como também colocou nossa marca no mapa com campanhas de tráfego pago
+                            que realmente trazem resultado. Hoje, a gente vê mais famílias chegando até nós e realizando
+                            o sonho da casa própria. Foi além do que esperávamos!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="./assets/img/portal.png" alt="Depoimento">
+                        <div>
+                            <h4>Portal da Camaratuba</h4>
+                            <p>Empresa - Mercado Imobiliário</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="investment" id="investimento">
+        <div class="container">
+            <h2 class="section-title">COMO FUNCIONA A <span class="highlight">MENTORIA</span></h2>
+            <p class="investment-subtitle">Escolha a modalidade que melhor se adapta ao seu momento atual e objetivos de
+                crescimento.</p>
+
+            <div class="pricing-container">
+
+
+                <div class="pricing-card featured">
+                    <div class="badge">Popular</div>
+                    <h3>MENTORIA PREMIUM</h3>
+                    <div class="price">
+                        <span class="current">R$2.500,00</span>
+                    </div>
+                    <ul class="features">
+                        <li>Diagnóstico + plano estratégico</li>
+                        <li>Acompanhamento de 30 dias</li>
+                        <li>Para afiliados, infoprodutores, negócios locais</li>
+                    </ul>
+                    <a href="https://wa.me/5581997560300?text=Oi%2C%20Rodolfo%21%20Vi%20sua%20Mentoria%20Premium%20do%20M%C3%A9todo%20CONECTAR%20e%20me%20interessei%20pelo%20acompanhamento%20individual.%20Pode%20me%20explicar%20como%20funciona%3F"
+                        target="_blank" class="btn primary">Quero Começar</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>MENTORIA EMPRESARIAL</h3>
+                    <div class="price">
+                        <span class="range">a partir de R$5.000,00</span>
+                    </div>
+                    <ul class="features">
+                        <li>Análise completa de funis, tráfego, equipe, branding</li>
+                        <li>Valor definido após diagnóstico estratégico</li>
+                        <li>Para empresas estabelecidas</li>
+                    </ul>
+                    <a href="https://wa.me/5581997560300?text=Ol%C3%A1%2C%20Rodolfo.%20Tenho%20interesse%20na%20Mentoria%20Empresarial%20do%20CONECTAR%20e%20gostaria%20de%20entender%20melhor%20como%20funciona%20o%20diagn%C3%B3stico%20e%20o%20projeto%20personalizado."
+                        target="_blank" class="btn secondary">Solicitar Diagnóstico</a>
+                </div>
+            </div>
+
+            <div class="benefits-box">
+                <h3>O QUE VOCÊ <span class="highlight">RECEBE</span></h3>
+                <ul class="benefits-list">
+                    <li><i class="fas fa-check-circle"></i> Método completo + E-book de aplicação</li>
+                    <li><i class="fas fa-check-circle"></i> Modelos de copy, criativos e páginas</li>
+                    <li><i class="fas fa-check-circle"></i> Bônus surpresa (Checklist de Autoridade + Diagnóstico de
+                        Instagram + Ferramentas de Vendas)</li>
+                </ul>
+
+                <h3>POR QUE <span class="highlight">FUNCIONA</span></h3>
+                <p class="benefits-quote">"Porque o Método CONECTAR une o que realmente move o resultado digital"</p>
+                <div class="benefits-tags">
+                    <span>Posicionamento</span>
+                    <span>Conteúdo</span>
+                    <span>Tráfego</span>
+                    <span>Vendas</span>
+                    <span>Acompanhamento estratégico</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Quanto tempo preciso dedicar aos estudos?</h3>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Recomendamos que você dedique pelo menos 5 horas semanais para obter resultados
+                            significativos. O conteúdo é disponibilizado de forma progressiva, permitindo que você
+                            avance no seu próprio ritmo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Preciso ter experiência prévia?</h3>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não! O Método Conectar foi desenhado para pessoas em diferentes níveis. Começamos do básico e
+                            avançamos gradualmente, garantindo que todos possam acompanhar o conteúdo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Por quanto tempo terei acesso ao conteúdo?</h3>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O acesso é vitalício. Uma vez que você adquira o método, poderá revisitar as aulas e
+                            materiais quantas vezes quiser, além de receber as atualizações futuras sem custos
+                            adicionais.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Como funciona a garantia?</h3>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oferecemos 7 dias de garantia incondicional. Se você sentir que o método não é para você,
+                            basta nos enviar um e-mail solicitando o reembolso e devolveremos 100% do seu investimento,
+                            sem perguntas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <h2>Pronto para Transformar sua Vida?</h2>
+            <p>Não deixe para depois o que pode transformar sua vida hoje.</p>
+            <a href="https://wa.me/5581997560300?text=Ol%C3%A1%2C%20Rodolfo%21%20Gostaria%20de%20conversar%20diretamente%20com%20voc%C3%AA%20sobre%20a%20Mentoria%20CONECTAR%20e%20entender%20qual%20plano%20%C3%A9%20ideal%20pra%20mim.%20Pode%20me%20ajudar%3F"
+                target="_blank" class="btn primary large">Quero Acessar o Método Conectar</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <h2>MÉTODO CONECTAR</h2>
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#beneficios">Benefícios</a></li>
+                        <li><a href="#para-quem">Para Quem</a></li>
+                        <li><a href="#como-funciona">Como Funciona</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                        <li><a href="#investimento">Investimento</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contato</h3>
+                    <p>Email: orodolfomkt@gmail.com</p>
+                    <p>Whatsapp: (81) 99756-0300</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Método Conectar - Todos os Direitos Reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

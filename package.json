@@ -1,0 +1,15 @@
+{
+  "name": "mentoria-conectar",
+  "version": "1.0.0",
+  "description": "Landing page Mentoria Conectar",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
